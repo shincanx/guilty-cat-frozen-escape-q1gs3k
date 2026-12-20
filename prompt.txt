@@ -1,0 +1,15 @@
+Kamu BUILDER entry make.fun. Bangun Guilty Cat e3 sampai commit lokal. Jangan tanya user, jangan submit, jangan buat repo GitHub.
+Slug: u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d Deadline 2026-12-21T00:30:00Z Gate PNG 1024x1024 <1MiB entry.png.
+Konsep "Frozen Mid-Escape": kucing oranye tabby membeku tiptoe menyelinap, kaki belakang di mug kopi terguling, kepala menoleh kamera mata besar ketahuan telinga rata mulut kaget, genangan kopi lantai dapur terang, tanpa teks.
+- Direktori BARU ~/workspace/makefun/guilty-cat-e3-XXXXXX suffix acak6 (jangan ip5fre/ywqvdr/wufdwe/bxkzup/34r7qx, jangan sentuh karantina).
+- Kit FRESH https://make.fun/c/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d/kit, baca ~/workspace/custom-skills/makefun/SKILL.md, kit di luar repo ~/workspace/makefun/kit-guilty-e3-XXXXXX, init.
+- Flag execution-risk: BERHENTI laporkan karantina.
+- Generate PNG 1024 via media tool, cp cat.png ke repo selama sesi, <1MiB.
+- main.py baca via __file__, tulis $MAKEFUN_OUTPUT_DIR/entry.png fallback /output/entry.png.
+- Tulis main.py→uji→EDIT revisi→uji→README→prompt.txt→commit.
+- README badge repo guilty-cat-frozen-escape-<suffix>:
+https://make.fun/badge/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d.svg
+https://make.fun/badge/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d/shincanx/guilty-cat-frozen-escape-<suffix>/rank.svg
+https://make.fun/badge/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d/shincanx/guilty-cat-frozen-escape-<suffix>/reward.svg
+Link https://make.fun/bounty/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d
+Laporkan workdir kitdir repo commit PNG uji.
